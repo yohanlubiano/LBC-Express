@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>LBC Express: Delivery, Shipping, and Courier Services</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/png" href="LBC-Logo.png">
+</head>
+<body>
+
+<div class="top">
+    <div class="ticker">
+        <span>🎓 School project demo &nbsp;•&nbsp; 🚚 Free pickup for your first booking &nbsp;•&nbsp; 💸 Padala fees start at ₱30 &nbsp;•&nbsp; 📦 Same-day delivery in Metro Manila &nbsp;•&nbsp; 🌏 Box Abroad now available</span>
+    </div>
+</div>
+
+<header id="hd"></header>
+
+<div id="app"></div>
+
+<footer>
+  <div class="fcols">
+    <div><div class="logo">LBC <span>Express</span></div><p>Courier, cargo and padala across the Philippines.</p></div>
+    <div><h4>Services</h4><a href="#/book">Send a Package</a><a href="#/boxes">Box Abroad</a><a href="#/remit">Padala</a><a href="#/rates">Rates</a><a href="#/track">Track</a></div>
+    <div><h4>Company</h4><a href="#/branches">Branches</a><a href="#/login">Log in</a><a href="#/register">Create account</a></div>
+    <div><h4>Contact</h4><p>09096232191<br>support@LBCexpress.com<br>Mon-Sun 8AM-8PM</p></div>
+  </div>
+  <div class="copy">© 2026 LBC Express: Express Delivery, Shipping, and Courier Services courier, cargo and padala system.</div>
+</footer>
+
+<button id="totop" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Back to top">↑</button>
+<button id="chatBtn" onclick="toggleChat()">💬 Help</button>
+
+<div id="chat" hidden>
+  <div class="chead">LBC Express Help <span onclick="toggleChat()" style="cursor:pointer">✕</span></div>
+  <div id="cbody"><div class="bot">Hi! How can I help you today?</div></div>
+  <div class="cq">
+    <button onclick="askChat(0)">How do I track?</button>
+    <button onclick="askChat(1)">How much is shipping?</button>
+    <button onclick="askChat(2)">How does padala work?</button>
+    <button onclick="askChat(3)">Where are your branches?</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
